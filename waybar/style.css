@@ -1,0 +1,282 @@
+
+@import "colors.css";
+
+* {
+  font-family: "Google Sans Flex", "JetBrainsMono Nerd Font Propo";
+  font-size: 13px;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  min-height: 0px;
+  min-width: 0;
+}
+
+#group-workspace-clock {
+background: @base;
+}
+
+window#waybar {
+background: transparent;
+}
+
+tooltip {
+  background: @base;
+  border-radius: 24px;
+}
+tooltip label {
+  color: @text;
+}
+
+#workspaces {
+min-height: 0;
+background: @base;
+font-weight: bold;
+margin: 7px 0;
+padding: 5px 7px;
+border-radius: 0px;
+font-weight: normal;
+font-style: normal;
+transition: all 0.2s ease-in-out;
+}
+
+#workspaces button {
+color: @text;
+background: transparent;
+border-radius: 999px;
+font-weight: bold;
+padding: 1px 6px;
+margin: 2px 2px;
+transition: all 0.2s ease-in-out;
+}
+
+
+
+#workspaces button.active {
+color: @text;
+font-weight: bold;
+padding: 1px;
+background: linear-gradient(150deg, @blue 0%, @pink 100%);
+transition: all 0.2s ease-in-out;
+border-radius: 20px;
+min-width: 45px;
+}
+
+
+
+#workspaces button.active:hover {
+background:  linear-gradient(150deg, @pink 0%, @blue 100%);
+color: @text;
+padding: 1px;
+min-width: 45px;
+border-radius: 20px;
+transition: all 0.2s ease-in-out;
+}
+
+
+#workspaces button:hover {
+background: linear-gradient(150deg, @blue 0%, @pink 100%);
+color: @text;
+padding-left: 10px;
+padding-right: 10px;
+margin-top: 2px;
+margin-bottom: 2px;
+transition: all 0.2s ease-in-out;
+}
+
+#workspaces button.urgent {
+border-radius: 5px;
+padding: 1px;
+margin: 5px 0;
+padding: 1px 6px;
+margin: 2px 2px;
+color: @text;
+background-color: @yellow;
+box-shadow: @yellow;
+border: 3px @yellow;
+animation: urgentBlink 1s linear infinite alternate;
+}
+
+
+@keyframes urgentBlink {
+  to {
+    background-color: @yellow;
+  }
+}
+
+
+
+#custom-quick {
+color: @text;
+transition: all 0.2s ease-in-out;
+border-radius: 0px;
+margin: 7px 0;
+padding: 5px 11px;
+background-color: @base;
+}
+
+#power-profiles-daemon {
+color: @text;
+transition: all 0.2s ease-in-out;
+border-radius: 0px;
+margin: 7px 0;
+padding: 5px 11px;
+background-color: @base;
+}
+
+#custom-separator {
+color: @text;
+background-color: @base;
+border-radius: 0;
+margin: 7px 0;
+font-size: 11px;
+padding: 5px 2px;
+transition: all 0.2s ease-in-out;
+}
+
+#custom-media {
+color: transparent;
+background-color: @base;
+border-radius: 0px;
+margin: 7px 0;
+padding: 2px 7px;
+font-size: 0px;
+letter-spacing: -10px;
+
+transition: 0.7s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+#custom-media.Playing {
+color: @teal;
+margin: 7px 0;
+padding: 5px 20px;
+font-size: 13px;
+letter-spacing: 0;
+}
+
+#custom-swaync {
+color: transparent;
+background: transparent;
+font-size: 0px;
+padding: 0px;
+margin: 0px;
+letter-spacing: -10px;
+transition: all 0.7s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+#custom-swaync.waiting {
+color: @red;
+background: @base;
+border-radius: 0px;
+margin: 7px 0;
+padding: 5px 11px;
+font-size: 14px;
+letter-spacing: 0;
+transition: all 0.7s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+#pulseaudio-slider scale {
+  min-height: 1px;
+}
+
+#pulseaudio-slider {
+border-radius: 0;
+margin: 7px 0;
+padding: 5px 7px;
+background-color: @base;
+}
+
+
+#pulseaudio-slider slider {
+min-width: 20px;
+min-height: 10px;
+border-radius: 999px;
+color: @crust
+}
+
+
+#pulseaudio-slider trough {
+min-width: 150px;
+border-radius: 5px;
+background-color: @surface1;
+}
+
+
+#pulseaudio-slider highlight {
+border-radius: 5px;
+background: linear-gradient(150deg, @pink 0%, @blue 100%);
+}
+
+#clock {
+color: @text;
+font-weight: bold;
+background-color: @base;
+border-radius: 24px 0 0 24px;
+margin: 7px 0 7px 7px;
+padding: 5px 12px;
+transition: all 0.2s ease-in-out;
+}
+
+
+#pulseaudio {
+color: @yellow;
+background-color: @base;
+border-radius: 0;
+margin: 7px 0;
+padding: 5px 11px;
+transition: all 0.2s ease-in-out;
+}
+
+#custom-off {
+color: @red;
+transition: all 0.2s ease-in-out;
+margin: 7px 7px 7px 0;
+padding: 5px 11px;
+border-radius: 0 24px 24px 0;
+background-color: @base;
+}
+
+#battery:hover,
+#custom-appmenu:hover {
+transition: all 0.2s ease-in-out;
+background: @primary;
+border-radius: 24px;
+}
+
+#network {
+color: @pink;
+transition: all 0.2s ease-in-out;
+border-radius: 0px;
+margin: 7px 0;
+padding: 5px 11px;
+background-color: @base;
+}
+
+#custom-dnd {
+background-color: @base;
+margin: 7px ;
+padding: 5px 12px;
+border-radius: 24px;
+transition: all 0.2s ease-in-out;
+}
+
+
+
+#custom-dnd.dnd-on {
+color: @red;
+}
+
+#custom-dnd.dnd-off {
+color: @green;
+}
+
+#battery,
+#custom-appmenu {
+  color: @text;
+  transition: all 0.2s ease-in-out;
+  min-height: 0;
+  margin: 7px ;
+  padding: 5px 12px;
+  border-radius: 24px;
+  background-color: @base;
+}

@@ -1,0 +1,64 @@
+* {
+background-image: none;
+font-size: 20px;
+font-family: "Google Sans Flex";
+}
+
+@import '../../.config/waybar/colors.css';
+
+window {
+	background-color: rgba(17, 17, 17, 0.45)
+}
+
+button {
+	border-radius: 24px;
+	margin: 10px;
+	color: @text;
+	border-color: @sapphire;
+	background-color: rgba(0, 0, 0, 0.5);
+	outline-style: none;
+	border-style: solid;
+	border-width: 0px;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 20%;
+	box-shadow: none;
+	text-shadow: none;
+	transition: all 0.2s ease-in-out;
+}
+
+button:hover,button:focus {
+	background-color: @primary;
+	background-size: 30%;
+	transition: all 0.2s ease-in-out;
+}
+
+
+button span {
+	font-size: 1.2em;
+}
+
+
+#lock {
+background-image: image(url("./icons/lock.png"));
+}
+
+#logout {
+background-image: image(url("./icons/logout.png"));
+}
+
+#suspend {
+background-image: image(url("./icons/sleep.png"));
+}
+
+#shutdown {
+background-image: image(url("./icons/power.png"));
+}
+
+#reboot {
+background-image: image(url("./icons/restart.png"));
+}
+
+#hibernate {
+background-image: image(url("./icons/hibernate.png"));
+}
