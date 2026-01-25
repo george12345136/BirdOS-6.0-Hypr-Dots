@@ -1,7 +1,54 @@
 # BirdOS-6.0-Hypr-Dots
 
-Website:
+Website: https://george12345136.github.io/BirdOS-Website/
 
-Install BirdOS(On website): 
+Install BirdOS(On website): https://george12345136.github.io/BirdOS-Website/download.html
 
-Install BirdOS 6.0
+This is an manual install of BirdOS 6.0:
+
+NOTE: Manual install is not recommend anymore, as we have made an installer script, if we ever stop posting manual install, will be manual install from community(from Reddit and Discord)
+
+NOTE from BirdOS 5.0: (other things)THIS IS A MANUAL INSTALL, DONT MESS UP!
+
+Prepare: See how to install Arch Linux on https://george12345136.github.io/BirdOS-Website/download.html
+
+Packages to install: 
+
+
+    sudo pacman -S firefox kitty hyprland fastfetch pavucontrol swaync hyprlock waybar htop rofi git thunar swww papirus-icon-theme hyprshot playerctk nwg-look power-profiles-daemon
+
+Copy the BirdOS 6.0 Git:
+
+cd ~/.config
+git clone https://github.com/george12345136/BirdOS-6.0-Hypr-Dots.git
+
+Now open the folder BirdOS-6.0-Hypr-Dots(from terminal: cd BirdOS-6.0-Hypr-Dots) and move any folder than is called: waybar, swaync, hypr, wlogout, rofi, kitty, fastfetch to ~/.config, now for the folder Google_Sans_Flex to ~/.local/share/fonts (Note: is the fonts folder does not exist, create one, if you are on the terminal run mkdir fonts), after you move the folder Google_Sans_Flex, now the fonts will load, then on your terminal run: fc-cache -fv so will load the Google Font
+
+Enable Power Profiles Daemon: 
+
+
+    sudo systemctl enable --now power-profiles-daemon.service
+
+Setting the theme up: 
+
+    git clone --depth 1 https://github.com/vinceliuice/Colloid-gtk-theme.git /tmp/colloid-install
+
+    cd /tmp/colloid-install
+
+    ./install.sh
+
+And wait until the script is done
+
+Install Yay: 
+
+    git clone https://aur.archlinux.org/yay.git
+    cd yay
+    makepkg -si
+
+After it done, install those packages:
+
+yay -S wlogout
+yay -S nerd-fonts
+yay -S apple_cursor
+
+Now, is done, simply log out and select Hyprland from your Login Screen
