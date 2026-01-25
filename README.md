@@ -47,8 +47,8 @@ Install Yay:
 
 After it done, install those packages:
 
-yay -S wlogout
-yay -S nerd-fonts
-yay -S apple_cursor
+    yay -S wlogout
+    yay -S nerd-fonts
+    yay -S apple_cursor
 
 Now, is done, simply log out and select Hyprland from your Login Screen
