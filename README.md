@@ -1,5 +1,8 @@
 # BirdOS-6.0-Hypr-Dots
 
+WARNING: Saturday, July 4, 2026 FROM TODAY THIS REPOSITORY IS CLOSED AND WONT BE UPDATED, THE WEBSITE USED
+AI SO I AM CLOSING THE WEBSITE AND MAKING A NEW ONE WITHOUT AI, IF ANYONE WANT, TO FORK IT AND FIX IT, ADD ALSO SUPPORT FOR LUA AS I DO NOT!!!
+
 Website: https://george12345136.github.io/BirdOS-Website/
 
 Install BirdOS(On website): https://george12345136.github.io/BirdOS-Website/download.html
