@@ -3,6 +3,12 @@
 WARNING: Saturday, July 4, 2026 FROM TODAY THIS REPOSITORY IS CLOSED AND WONT BE UPDATED, THE WEBSITE USED
 AI SO I AM CLOSING THE WEBSITE AND MAKING A NEW ONE WITHOUT AI, IF ANYONE WANT, TO FORK IT AND FIX IT, ADD ALSO SUPPORT FOR LUA AS I DO NOT!!!
 
+Info: Wednesday, July 8, 2026: I forgot to say that the script (install.sh) does not exist anymore and i do not reccomend installing it, i am creating a new one called birdDots, also this setup is ugly and half broken, i do reccomend to use it for 
+the scripts in the dotfiles, is very messy itself and i would like than is end of an era for this setup, back then the hype i had for this setup was 101, but now is trash, however if you like it, i would reccomend making a fork of it in .lua and fix it
+
+Good luck
+
+
 Website: https://george12345136.github.io/BirdOS-Website/
 
 Install BirdOS(On website): https://george12345136.github.io/BirdOS-Website/download.html
