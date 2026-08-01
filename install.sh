@@ -2,8 +2,7 @@
 
 REPO_URL="https://github.com/george12345136/BirdOS-6.0-Hypr-Dots.git"
 
-echo "    (OLD) BirdOS 6.0  "
-
+echo "  (OLD - UNSTABLE - BAD) BirdOS 6.0  "
 
 echo "Installing Dependencies..."
 sudo pacman -S --needed --noconfirm \
