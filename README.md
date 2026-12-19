@@ -1,9 +1,4 @@
-Hello
-
-This is my personal hyprland dots(was)
-
-Is (yes) pretty unstable
-
-Fork it and fix it
-
-No lua update
+This is one of my old linux rices
+yep unlike my (name) that is mostly human code(ai helped in some scripts)
+this is 95% ai slop
+no lua update and it looks realy bad
